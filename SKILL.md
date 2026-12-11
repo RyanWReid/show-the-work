@@ -11,7 +11,7 @@ description: Finish every substantial task (a trip plan, research, a code change
 
 1. **One-line outcome** at the top: what happened, and the one thing needed from the owner (or "nothing").
 2. **Pictures.** No page ships without them.
-   - Code/UI change: screenshots **before and after**, phone width (390) first, then desktop (1440). Take them yourself (Playwright or the box's Chrome), look at them before using them.
+   - Code/UI change: screenshots **before and after**, phone width (390) first, then desktop (1440). Take them with a headless browser at both widths and put the before and after side by side. Look at them before using them.
    - Trip / place / product: real photos of the actual place or item. Sources in order: the venue's or official site's own images, Wikimedia Commons (credit the author and licence under the photo), screenshots you took of the live page (prices, listings, maps). Never AI-generated images presented as real places.
    - Data: a chart, not a table, when there are more than ~5 numbers.
    - **Every media item has a Download button**: each video, picture and file on a page gets a clear Download button that saves the full-quality file, not the light web preview. Use a plain `<a href=".." download>` next to each item, 44 px tall, on its own line on a phone.
